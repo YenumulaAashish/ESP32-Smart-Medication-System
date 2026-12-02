@@ -1,0 +1,20 @@
+# Local credentials (never commit)
+secrets.h
+.env
+.env.*
+!.env.example
+
+# Arduino / build output
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# Local editor and OS metadata
+.vscode/
+.DS_Store
+Thumbs.db
